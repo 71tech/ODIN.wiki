@@ -1,6 +1,6 @@
 For server side processing of multiple files use sa38 > ZODIN_MULTIFILE.
 
-**Note that the program always runs in Batch mode, hence it will post without further prompt.**
+**Note that the program always runs in [Batch mode](https://github.com/71tech/ODIN/wiki/Batch-mode), hence it will post without further prompt.**
 
 # Selection
 ![ZODIN_MULTIFILE](https://github.com/71tech/ODIN/blob/main/img/Screenshot_Multi.PNG?raw=true)
