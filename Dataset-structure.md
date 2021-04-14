@@ -16,5 +16,5 @@ COUNTER;STRATEGY;BUKRS;BUTXT;XBLNR;BLDAT;BUDAT;BLART;SGTXT;LIFNR;KUNNR;HKONT;WRB
 2;MY_OPTIONAL_STRATEGY;81;Another example;INVOICE-002;27.03.2020;26.03.2020;KR;Text position;802236;;;119,00;;EUR;V2;Another custom value
 ```
 ### Example (Excel)
-
-![](RackMultipart20210412-4-11etf58_html_f97dad34804c9fba.png)
+[Simple Excel input](https://github.com/71tech/ODIN/blob/0f422997fa227a9ae28abcf8fa55edc837d3145a/examples/ODIN_simple.xlsx)
+![Simple Excel input](https://github.com/71tech/ODIN/blob/0f422997fa227a9ae28abcf8fa55edc837d3145a/img/ODIN_simple0.PNG)
