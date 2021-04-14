@@ -21,10 +21,8 @@
 | **ZLSPR** | Payment Block Key |
 | **QSSKZ** | Withholding Tax Code, available for vendor only |
 | **LZBKZ** | State Central Bank Indicator |
-| **KURSF** | Exchange rate;
- if neither of KURSF and KURSF\_M is supplied, current exchange rate (tcurr) will apply |
-| **KURSF\_M** | Exchange rate, indirect quotation, i.e. units of foreign currency per unit of local currency (displayed in SAP with leading &quot;/&quot; or negative sign, leave out prefix and sign here);
- if neither of KURSF and KURSF\_M is supplied, current exchange rate (tcurr) will apply |
+| **KURSF** | Exchange rate; if neither of KURSF and KURSF\_M is supplied, current exchange rate (tcurr) will apply |
+| **KURSF\_M** | Exchange rate, indirect quotation, i.e. units of foreign currency per unit of local currency (displayed in SAP with leading &quot;/&quot; or negative sign, leave out prefix and sign here); if neither of KURSF and KURSF\_M is supplied, current exchange rate (tcurr) will apply |
 | **XREF1** | Business Partner Reference Key |
 | **XREF2** | Business Partner Reference Key |
 | **XREF3** | Reference key for line item |
