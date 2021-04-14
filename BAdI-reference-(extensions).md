@@ -69,7 +69,7 @@ Note that ODIN uses FMs BAPI_ACC_DOCUMENT_POST / BAPI_ACC_DOCUMENT_CHECK for pos
     ENDLOOP.
 ```
 ### Example: before posting
-
+```
   METHOD zodin_intf_posting~before.
     "Check IBAN of vendor against field CUSTOM1
     DATA iban TYPE iban.
@@ -87,3 +87,4 @@ Note that ODIN uses FMs BAPI_ACC_DOCUMENT_POST / BAPI_ACC_DOCUMENT_CHECK for pos
       ENDIF.
     ENDLOOP.
   ENDMETHOD.
+```
