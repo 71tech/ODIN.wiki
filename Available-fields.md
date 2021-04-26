@@ -4,8 +4,8 @@
 | **STRATEGY** | If supplied, extensions (BAdIs) will be called and the field value of STRATEGY will be passed as filter, see [BAdI Reference](#_BAdI_Reference) |
 | **BUKRS** | Company Code, note that cross-company code postings are possible |
 | **BUTXT** | Document Header Text |
-| **BLDAT** | Document Date in Document |
-| **BUDAT** | Posting Date in the Document |
+| **BLDAT** | Document Date in Document; **in Excel the cell must be formated as date** |
+| **BUDAT** | Posting Date in the Document; **in Excel the cell must be formated as date** |
 | **BLART** | Document type |
 | **SGTXT** | Item Text |
 | **LIFNR** | Account Number of Vendor or Creditor |
@@ -26,7 +26,7 @@
 | **XREF1** | Business Partner Reference Key |
 | **XREF2** | Business Partner Reference Key |
 | **XREF3** | Reference key for line item |
-| **ZFBDT** | Baseline Date for Due Date Calculation |
+| **ZFBDT** | Baseline Date for Due Date Calculation; **in Excel the cell must be formated as date** |
 | **BEWAR** | Transaction type |
 | **KOSTL** | Cost Center |
 | **PROJK** | Work Breakdown Structure Element (WBS Element) |
