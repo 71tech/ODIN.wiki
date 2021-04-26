@@ -3,7 +3,7 @@ ODIN uses FMs BAPI_ACC_DOCUMENT_POST / BAPI_ACC_DOCUMENT_CHECK for posting, henc
 Furthermore ODIN provides extensions at various events in Enhancement Spot (se18) ZODIN_EXTENSION. **The filter value in your BAdI implementation must match the field value of STRATEGY in your input data**. Find a list of available extensions below.
 
 
-| **BAdI Definition / Interface** | **Method** | **Time** | **Recommended Use** | **Effect when Exception zcx_odin is thrown** |
+| **BAdI Definition / Interface** | **Method** | **Event** | **Recommended Use** | **Effect when Exception zcx_odin is thrown** |
 | --- | --- | --- | --- | --- |
 | ZODIN_MAPPING /ZODIN_INTF_MAPPING | BEFORE | Before Mapping; called one time per file on test run and live run, see [Batch mode](https://github.com/71tech/ODIN/wiki/Batch-mode) | Manipulate external data before mapping, e.g. translate VAT in % to SAP tax code | Display error message, return to selection screen |
 | ZODIN_MAPPING /ZODIN_INTF_MAPPING | AFTER | After Mapping; called one time per file on test run and live run, see [Batch mode](https://github.com/71tech/ODIN/wiki/Batch-mode) | Manipulate internal data after mapping has been done | Display error message, return to selection screen. If you still want to display the ALV list, don't use an exception, but set error state in erroneous line as suggested here: [Snippet after mapping error for ALV list](#snippet-after-mapping-error-for-alv-list) |
