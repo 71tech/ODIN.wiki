@@ -49,3 +49,4 @@
 | **REBZG** | Document no. of the invoice to which the transaction belongs |
 | **REBZJ** | Fiscal Year of the Relevant Invoice (for Credit Memo) |
 | **REBZZ** | Line Item in the Relevant Invoice |
+| **BSCHL** | Posting Key |
