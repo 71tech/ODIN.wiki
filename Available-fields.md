@@ -49,4 +49,4 @@
 | **REBZG** | Document no. of the invoice to which the transaction belongs |
 | **REBZJ** | Fiscal Year of the Relevant Invoice (for Credit Memo) |
 | **REBZZ** | Line Item in the Relevant Invoice |
-| **BSCHL** | Posting Key |
+| **BSCHL** | Posting Key; note he posting key does not have to be specified in most cases, but only if the default setting (by SAP standard) is to be overridden |
