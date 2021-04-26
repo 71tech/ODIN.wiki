@@ -1,6 +1,7 @@
-Enhancement Spot (se18): ZODIN_EXTENSION. The filter value in your BAdI implementation must match the field value of STRATEGY in your input data. Find a list of available extensions below.
+ODIN uses FMs BAPI_ACC_DOCUMENT_POST / BAPI_ACC_DOCUMENT_CHECK for posting, hence SAP standard extension BADI_ACC_DOCUMENT is also available an can be used for instance for authority checks. ODIN comes with the implementation ZODIN_ACC of BADI_ACC_DOCUMENT, which is used for setting the following fields which are not part of the BAPI_ACC_DOCUMENT import interface: BSCHL, REBZG, REBZJ, REBZZ.
 
-Note that ODIN uses FMs BAPI_ACC_DOCUMENT_POST / BAPI_ACC_DOCUMENT_CHECK for posting, hence SAP standard extension BADI_ACC_DOCUMENT is also available.
+Furthermore ODIN provides extensions at various events in Enhancement Spot (se18) ZODIN_EXTENSION. **The filter value in your BAdI implementation must match the field value of STRATEGY in your input data**. Find a list of available extensions below.
+
 
 | **BAdI Definition / Interface** | **Method** | **Time** | **Recommended Use** | **Effect when Exception zcx_odin is thrown** |
 | --- | --- | --- | --- | --- |
