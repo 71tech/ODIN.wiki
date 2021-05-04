@@ -9,7 +9,7 @@ If you like to use other field names than in the list below, the table ZODIN_ALI
 | **COUNTER** | Document counter, provide one unique numeric value > 0 per FI document (not per line item) |
 | **STRATEGY** | If supplied, extensions (BAdIs) will be called and the field value of STRATEGY will be passed as filter, see [BAdI Reference](#_BAdI_Reference) |
 | **BUKRS** | Company Code, note that cross-company code postings are possible |
-| **BUTXT** | Document Header Text |
+| **BKTXT** | Document Header Text |
 | **BLDAT** | Document Date in Document; **in Excel the cell must be formated as date** |
 | **BUDAT** | Posting Date in the Document; **in Excel the cell must be formated as date** |
 | **BLART** | Document type |
