@@ -1,3 +1,9 @@
+# Alias table
+If you like to use other field names than in the list below, the table ZODIN_ALIAS is available. Edit this table via transaction se16n. Leave the STRATEGY field empty for global entries, otherwise entries are only valid for the specified strategy. Example:
+
+![ZODIN_ALIAS](https://github.com/71tech/ODIN/blob/e5fc2ee2bf92ce23acab47f73a258895d200562d/img/ZODIN_ALIAS.PNG)
+
+# Field list
 | **Field** | **Description** |
 | --- | --- |
 | **COUNTER** | Document counter, provide one unique numeric value > 0 per FI document (not per line item) |
