@@ -17,8 +17,8 @@ If you like to use other field names than in the list below, the table ZODIN_ALI
 | **LIFNR** | Account Number of Vendor or Creditor |
 | **KUNNR** | Customer Number |
 | **HKONT** | General Ledger Account |
-| **WRBTR\_S** | Amount gross in document currency in debit. WRBTR\_S and WRBTR\_H must add up to 0 within a document |
-| **WRBTR\_H** | Amount gross in document currency in credit. WRBTR\_S and WRBTR\_H must add up to 0 within in a document |
+| **WRBTR\_S** | Amount gross in document currency in debit. The difference between WRBTR\_S and WRBTR\_H must be 0 within one document. |
+| **WRBTR\_H** | Amount gross in document currency in credit. The difference between WRBTR\_S and WRBTR\_H must be 0 within one document. |
 | **WAERS** | Currency Key |
 | **MWSKZ** | Tax on Sales/Purchases Code |
 | **ZTERM** | Terms of Payment Key |
