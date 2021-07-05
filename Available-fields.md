@@ -58,3 +58,7 @@ If you like to use other field names than in the list below, the table ZODIN_ALI
 | **BSCHL** | Posting Key; note he posting key does not have to be specified in most cases, but only if the default setting (by SAP standard) is to be overridden |
 | **KUNNR_GL** | ID customer in G/L position (use field KUNNR if you want to post a customer position) |
 | **LIFNR_GL** | ID vendor in G/L position (use field LIFNR if you want to post a vendor position) |
+| **ANLN1** | Main Asset Number |
+| **ANLN2** | Asset Subnumber |
+| **PRCTR** | Profit Center |
+
